@@ -60,7 +60,7 @@ const Contact = () => {
         message: ''
       })
     } catch (error) {
-      setSubmitMessage('Erro ao enviar mensagem. Tente novamente.')
+      setSubmitMessage(`Erro ao enviar mensagem. Tente novamente. ${error}`)
     }
     
     setIsSubmitting(false)
